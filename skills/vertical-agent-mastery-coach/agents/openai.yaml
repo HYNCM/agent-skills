@@ -1,0 +1,8 @@
+# OpenAI Codex 技能界面与调用策略配置
+interface:
+  display_name: "垂直领域 Agent 实战导师"
+  short_description: "以开源私有化、一手源码拆解与客观实证驱动垂直 Agent 深度实战。"
+
+policy:
+  # 允许模型根据 SKILL.md 中的 description 自动触发，也可通过 $vertical-agent-mastery-coach 显式调用
+  allow_implicit_invocation: true
